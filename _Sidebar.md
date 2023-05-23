@@ -1,6 +1,6 @@
 # CMD
 ## ✨프로젝트 관련 문서
-[📜PMP 문서](https://github.com/kit-cmd/.github/files/11522099/CMD.pptx) <br/>
+[📜PMP 문서](https://github.com/kit-cmd/Disaster-Response-Chatbot/blob/main/CMD_PMP.pdf) <br/>
 [📒노션 페이지](https://www.notion.so/ICT-d4c12cd695e646348ff91f7086f911c4) <br/>
 [🖌️프론트 디자인](https://www.figma.com/file/SpaznXsRVsogMixvXPZMNo/%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%94%94%EC%9E%90%EC%9D%B8?type=design&node-id=0%3A1&t=S1SVd7R1OlsCqh25-1) <br/>
 ## 🀫프로젝트 백로그
