@@ -15,7 +15,7 @@
 </div>
 
 ## ✅TechBlog
-[🚕GitHub Action 세미나 준비](https://velog.io/@freemoon99/Github-Action-%EC%84%B8%EB%AF%B8%EB%82%98-%EC%A4%80%EB%B9%84) <br/>
+[🚕GitHub Action 세미나 준비 - 박규현](https://velog.io/@freemoon99/Github-Action-%EC%84%B8%EB%AF%B8%EB%82%98-%EC%A4%80%EB%B9%84) <br/>
 
 ## 📑주간 회고
 <details>
